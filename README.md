@@ -14,8 +14,8 @@ Development: https://github.com/menpo/menpo3d
 Documentation: https://menpo3d.readthedocs.io/en/stable/
 
 A library inside the Menpo Project that makes manipulating 3D mesh data a
-simple task: importing, visualizing (with Mayavi) and rasterizing 3D
-meshes, correspondence, and 3D morphable models.
+simple task: importing, visualizing (with a moderngl viewer) and rasterizing
+3D meshes, correspondence, and 3D morphable models.
 
 
 Current build status
