@@ -1,13 +1,13 @@
 {% set name = "menpo3d" %}
-{% set version = "0.10.0" %}
+{% set version = "0.11.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2afa594ca0800f2771891ddc87ca15bd1bfde23beb2e206b2b5eb7ab07fefe73
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: b636565a4b0ae3b52550da1da28b61786a16838f3fe145ff43ce7094a8918e44
 
 build:
   number: 0
